@@ -66,3 +66,20 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+# Compiled files
+*.exe
+*.obj
+*.o
+
+# Logs
+*.log
+compile_error.txt
+timings.txt
+run_*.log
+
+# VS Code
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
